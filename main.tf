@@ -1,6 +1,5 @@
-data "aws_ami" "amazon_linux" {
+data "aws_ami" "app_ami" {
   most_recent = true
-  owners      = ["amazon"]
 
   filter {
     name   = "name"
