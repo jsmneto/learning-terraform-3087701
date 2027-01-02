@@ -14,13 +14,7 @@ variable "ami_filter" {
     name   = "bitnami-tomcat-*-x86_64-hvm-ebs-nami"
     owner  = "979382823631" # Bitnami
   }
-
-  filter = {
-    name   = "state"
-    values = ["available"]
-   }
- }
-
+}
 
 variable "enviroment" {
   description = "Deployment enviroment"
@@ -28,7 +22,6 @@ variable "enviroment" {
     name           = string 
     network_prefix = string
   })
-
   default = {
     name           = "dev"
     network_prefix = "10.0"
