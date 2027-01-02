@@ -3,11 +3,6 @@ variable "instance_type" {
   default     = "t3.micro"
 }
 
-
-data "aws_ami" "amazon_linux" {
-  most_recent = true
-  owners      = ["amazon"]
-
 variable "ami_filter" {
   description = "Name filter and owner for AMI"
   type = objetct ({
@@ -25,7 +20,7 @@ variable "ami_filter" {
     values = ["available"]
    }
  }
-}
+
 
 variable "enviroment" {
   description = "Deployment enviroment"
@@ -34,7 +29,7 @@ variable "enviroment" {
     network_prefix = string
   })
 
-  default{
+  default = {
     name           = "dev"
     network_prefix = "10.0"
   }
@@ -47,5 +42,5 @@ variable "enviroment" {
 
  variable "max_size" {
   description = "Maximum number of instances in the ASG"
-  max_size = 2
+  default = 2
  }
