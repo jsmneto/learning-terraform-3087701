@@ -11,8 +11,6 @@ data "aws_ami" "amazon_linux" {
     name   = "virtualization-type"
     values = ["hvm"]
   }
-
-  owner = [var.ami_filter.owner]
 }
 
 
