@@ -50,7 +50,7 @@ subnet_id = nodule.blog_vpc.public_subnets[0]
 
 module "blog_sg" {
   source  = "terraform-aws-modules/security-group/aws"
-  version = "6.9.0"
+  version = "6.0.0"
   
   vpc_id = module.blog_vpc.vpc_id
 
